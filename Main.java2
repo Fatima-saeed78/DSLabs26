@@ -1,0 +1,16 @@
+package SingleLinkedList;
+
+public class Main {
+    public static void main(String[] args) {
+        singleLinkedList<String> slist = new singleLinkedList<>();
+
+        slist.addFirst("Abeer");
+        slist.addFirst("gana");
+        slist.addFirst("abeer");
+        slist.addFirst("sondes");
+
+        slist.removeFirst();
+        slist.removeFirst();
+        slist.display();
+    }
+}
