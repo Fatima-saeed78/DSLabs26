@@ -1,0 +1,27 @@
+package CirucleLinkedList;
+
+public class Main {
+    public static void main(String[] args) {
+        CircularLinkedList<String> clist=new CircularLinkedList<String>();
+        clist.addFirst("Shahd");
+        clist.addFirst("Alaa");
+        clist.addLast("Shatha");//
+        clist.addLast("Noor");      //
+        clist.addLast("Ruba");     //
+        clist.addLast("Amal");// alaa shahd shatha noor ruba amal
+        clist.removeFirst();                    // shahd shatha noor ruba amal
+        clist.removeLast();                   // alaa shahd shatha noor ruba
+        System.out.println(clist.getFirst()); //shahd
+        System.out.println(clist.getLast()); // ruba
+        clist.display(); //shahd--> shatha--> noor--> ruba-->go first(shahd)
+
+        clist.rotate();
+        clist.display(); // shatha--> noor--> ruba-->shahd go first(shatha)
+
+
+
+
+
+
+    }
+}
